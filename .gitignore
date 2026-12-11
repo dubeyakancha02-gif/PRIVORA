@@ -1,0 +1,20 @@
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# SearXNG secrets and configuration
+searxng/core-config/settings.yml
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# System files
+.DS_Store
+
+# Dependencies
+node_modules/
+
